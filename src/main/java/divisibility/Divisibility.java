@@ -17,9 +17,19 @@ package divisibility;
 //10 is not divisible by 0
 
 
+import java.util.Scanner;
+
 public class Divisibility {
-
     public static void main(String[] args) {
-
+Scanner scnr = new Scanner(System.in);
+System.out.println("Enter the dividend:");
+int dividend = scnr.nextInt();
+System.out.println("Enter the divisor:");
+int divisor = scnr.nextInt();
+if (dividend % divisor ==0){
+    System.out.println(dividend +" is divisible by " + divisor+"!");
+}else{
+    System.out.println(dividend +" is not divisible by " + divisor);
+}
     }
 }
